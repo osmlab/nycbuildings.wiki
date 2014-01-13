@@ -1,1 +1,9 @@
-Welcome to the nycbuildings wiki!
+Welcome to the New York City Building Import page.
+
+# Script Bugs
+
+# Cleanup Process
+
+# Import Procedure
+
+# Community
