@@ -1,10 +1,10 @@
-###Description
+####Description
 There are numerous buildings that do not have address points.
 
-###Examples
+####Examples
 http://www.openstreetmap.org/way/247624970
 
-###Procedure
+####Procedure
 As the address points are not included in the source files, there are limited options.
 
 1. Collect the missing address points manually
