@@ -7,4 +7,7 @@ Welcome to the New York City Building Import page.
 
 #### Import Procedure
 
+#### Future Corrections
+* [Address Nodes on Garage](https://github.com/osmlab/nycbuildings/wiki/Address-Nodes-on-Garage)
+
 #### Community
