@@ -11,7 +11,7 @@ Cleanup is necessary because the import started with unforeseen problems with ho
 ## Import Procedure
 - Create a dedicated user account for the import (different from your personal account)
  - `<username>_nycbuildings`
-- Select an area on the [tasking manager job for this import](http://tasks.openstreetmap.us/job/2).
+- Select an area on the [tasking manager job](http://tasks.openstreetmap.us/job/2).
 - Open that area in JOSM
  - [enable Remote Control in preferences](http://josm.openstreetmap.de/wiki/Help/Preferences/RemoteControl) and make sure "Download objects to new layer" is checked, [screenshot](http://cl.ly/image/0n291j3c1p2x/Screen%20Shot%202013-10-08%20at%202.59.17%20PM.png)
 - Review that area and resolve any problems
