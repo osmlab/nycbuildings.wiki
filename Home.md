@@ -17,5 +17,18 @@ Cleanup is necessary because the import started with unforeseen problems with ho
 - Review that area and resolve any problems
 
 ## Future Corrections
+####School buildings
+- Buildings inside of schools should be tagged as `building=school`
+- They should not be tagged `amenity=school`
+- If possible outline the school boundary and tag that as `amenity=school`
+
+## Common Occurrences
+####Double Addresses
+- A similar address with different street names in the same area
+- Action: keep the address that correlates with the TIGER street immediately nearby
+- previous discussions:
+ - https://github.com/osmlab/nycbuildings/issues/54
+ - https://github.com/osmlab/nycbuildings/issues/37
+ - https://github.com/osmlab/nycbuildings/issues/75
 
 ## Community
