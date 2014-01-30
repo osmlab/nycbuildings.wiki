@@ -25,7 +25,7 @@ Cleanup is necessary because the import started with unforeseen problems with ho
 ## Common Occurrences
 ####Double Addresses
 - A similar address with different street names in the same area
-- Action: keep the address that correlates with the TIGER street immediately nearby
+- Action: keep both addresses
 - previous discussions:
  - https://github.com/osmlab/nycbuildings/issues/54
  - https://github.com/osmlab/nycbuildings/issues/37
