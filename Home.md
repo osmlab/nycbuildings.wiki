@@ -11,6 +11,12 @@ Cleanup is necessary because the import started with unforeseen problems with ho
  - [enable Remote Control in preferences](http://josm.openstreetmap.de/wiki/Help/Preferences/RemoteControl) and make sure "Download objects to new layer" is checked, [screenshot](http://cl.ly/image/0n291j3c1p2x/Screen%20Shot%202013-10-08%20at%202.59.17%20PM.png)
 - Review that area and resolve any problems
 
+####Validating
+To validate a layer:
+- Make sure the right layer is selected (green check mark in the layer box)
+- Enable the "Validation results" window (Window menu) and run validation by clicking "Validate" in the Validation results window.
+- Make sure nothing is selected when running validation or else only the selected elements will be validated.
+
 #### Merging
 The upload process is fairly straightforward, the most complex part is resolving conflicts between existing data and to-be-imported data: there are plenty of existing buildings in the New York City OSM map. Where they conflict with new data, a decision needs to be made. Here are a couple of simple rules to aid this decision:
 - Keep the best data
@@ -20,7 +26,7 @@ The upload process is fairly straightforward, the most complex part is resolving
 - Resolve preexisting conflicts
  - In case you run into preexisting conflicts that might not have to do anything with building or address manipulation, resolve them before uploading.
 
-## Future Corrections
+## Common issues
 ####School buildings
 - Buildings inside of schools should be tagged as `building=school`
 - They should not be tagged `amenity=school`
@@ -34,9 +40,8 @@ The upload process is fairly straightforward, the most complex part is resolving
  - https://github.com/osmlab/nycbuildings/issues/37
  - https://github.com/osmlab/nycbuildings/issues/75
 
-####Crossing Buildings errors
+####Crossing Buildings
 Validating new buildings and addresses, you will find many "Crossing Buildings" errors. They are easy to fix:
-
 - Right click on validation error, select "Zoom to problem"
 - Make sure no buildings overlap. Most errors occur when a building corner sits just inside a neighboring building. In these cases just join the corner to the building wall by selecting the node on the building corner and selecting "Join node to way" from the "Tools" menu
 - Checking against imagery
@@ -44,3 +49,6 @@ Validating new buildings and addresses, you will find many "Crossing Buildings" 
 - When in doubt, don't upload but report the task in question on http://github.com/osmlab/nycbuildings/issues
 
 ## Community
+
+##Questions?
+- Please open a ticket on https://github.com/osmlab/nycbuildings/issues, and add a screenshot if possible.
