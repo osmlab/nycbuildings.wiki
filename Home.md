@@ -27,6 +27,7 @@ The upload process is fairly straightforward, the most complex part is resolving
  - In case you decide to toss existing OSM data, do not toss existing attribute data, but copy it to new geometries.
 - Resolve preexisting conflicts
  - In case you run into preexisting conflicts that might not have to do anything with building or address manipulation, resolve them before uploading.
+- Merge existing POI data into buildings
 
 ## Common issues
 ####School buildings
@@ -49,6 +50,13 @@ Validating new buildings and addresses, you will find many "Crossing Buildings" 
 - Checking against imagery
 - Use good judgement in fixing misalignments. Note that likely, if buildings don't align with imagery, the buildings are correct. Especially the higher resolution imagery tends to suffer from misalignment.
 - When in doubt, don't upload but report the task in question on http://github.com/osmlab/nycbuildings/issues
+
+####General Advice/proceedure
+- [Write good changeset comments](http://wiki.openstreetmap.org/wiki/Good_changeset_comments)
+- Write english changeset comments
+- If you know something being imported is wrong but don't know how to proceed, don't upload it.
+- If it is obvious, move POIs into buildings where possible
+- If you have to split a building to conform to existing OSM data, it is acceptable to remove the DOITT tag.
 
 ## Cleanup Process
 #### Why Cleanup is necessary
