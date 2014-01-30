@@ -1,12 +1,6 @@
-Welcome to the New York City Building Import page.
-
-## Script Bugs
-
 ## Cleanup Process
 #### Why Cleanup
 Cleanup is necessary because the import started with unforeseen problems with how the source data was applied to OSM. This usually means the conversion script has to be modified to fix the problem and the source data has to be reprocessed. Data that was imported before a fix would then have to be cleaned up and have the fix applied.
-
-### 
 
 ## Import Procedure
 - Create a dedicated user account for the import (different from your personal account)
@@ -22,7 +16,6 @@ Cleanup is necessary because the import started with unforeseen problems with ho
 - They should not be tagged `amenity=school`
 - If possible outline the school boundary and tag that as `amenity=school`
 
-## Common Occurrences
 ####Double Addresses
 - A similar address with different street names in the same area
 - Action: keep both addresses
@@ -30,5 +23,14 @@ Cleanup is necessary because the import started with unforeseen problems with ho
  - https://github.com/osmlab/nycbuildings/issues/54
  - https://github.com/osmlab/nycbuildings/issues/37
  - https://github.com/osmlab/nycbuildings/issues/75
+
+####Crossing Buildings errors
+Validating new buildings and addresses, you will find many "Crossing Buildings" errors. They are easy to fix:
+
+- Right click on validation error, select "Zoom to problem"
+- Make sure no buildings overlap. Most errors occur when a building corner sits just inside a neighboring building. In these cases just join the corner to the building wall by selecting the node on the building corner and selecting "Join node to way" from the "Tools" menu
+- Checking against imagery
+- Use good judgement in fixing misalignments. Note that likely, if buildings don't align with imagery, the buildings are correct. Especially the higher resolution imagery tends to suffer from misalignment.
+- When in doubt, don't upload but report the task in question on http://github.com/osmlab/nycbuildings/issues
 
 ## Community
