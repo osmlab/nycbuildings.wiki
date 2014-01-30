@@ -6,10 +6,17 @@ Cleanup is necessary because the import started with unforeseen problems with ho
 ## Import Procedure
 - Create a dedicated user account for the import (different from your personal account)
  - `<username>_nycbuildings`
-- Select an area on the [tasking manager job](http://tasks.openstreetmap.us/job/2).
-- Open that area in JOSM
- - [enable Remote Control in preferences](http://josm.openstreetmap.de/wiki/Help/Preferences/RemoteControl) and make sure "Download objects to new layer" is checked, [screenshot](http://cl.ly/image/0n291j3c1p2x/Screen%20Shot%202013-10-08%20at%202.59.17%20PM.png)
-- Review that area and resolve any problems
+- In the [tasking manager](http://tasks.openstreetmap.us/job/2), click on the task tab and claim a task on the map by clicking on an area you'd like to work in
+- Click the "JOSM" button, this will open the area in JOSM and load up existing OSM data
+ - be sure to [enable Remote Control in preferences](http://josm.openstreetmap.de/wiki/Help/Preferences/RemoteControl) and make sure "Download objects to new layer" is checked, [screenshot](http://cl.ly/image/0n291j3c1p2x/Screen%20Shot%202013-10-08%20at%202.59.17%20PM.png)
+- Click the ".osm" button, this will open new buildings and address data in a separate layer
+- Select the new buildings and addresses layer and validate the layer, fix all issues (more in Common Issues below)
+- Copy all geometry from new buildings and addresses layer and paste it into the existing OSM data layer.
+- Run validation on the existing OSM data layer that now contains new data, resolve all issues emanating from collisions between existing and new data (see merge rules).
+- Do a sanity check on data: do buildings register with imagery? Do addresses correspond to adjacent roads? (more on imagery below)
+- Merge POI information from nodes to corresponding building ways where there a POI clearly corresponds to a building. This is a clear case most often with schools and churches. When in doubt, leave the POI where it is.
+- Upload data to OSM
+- Go back to the Tasking Manager and mark the task as done (but not as validated)
 
 ####Validating
 To validate a layer:
