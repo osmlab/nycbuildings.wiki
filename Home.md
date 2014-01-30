@@ -1,8 +1,3 @@
-## Cleanup Process
-#### Why Cleanup
-Cleanup is necessary because the import started with unforeseen problems with how the source data was applied to OSM. This usually means the conversion script has to be modified to fix the problem and the source data has to be reprocessed. Data that was imported before a fix would then have to be cleaned up and have the fix applied.
-
-
 ## Import Procedure
 - Create a dedicated user account for the import (different from your personal account)
  - `<username>_nycbuildings`
@@ -55,7 +50,9 @@ Validating new buildings and addresses, you will find many "Crossing Buildings" 
 - Use good judgement in fixing misalignments. Note that likely, if buildings don't align with imagery, the buildings are correct. Especially the higher resolution imagery tends to suffer from misalignment.
 - When in doubt, don't upload but report the task in question on http://github.com/osmlab/nycbuildings/issues
 
-## Community
+## Cleanup Process
+#### Why Cleanup is necessary
+Cleanup is necessary because the import started with unforeseen problems with how the source data was applied to OSM. This usually means the conversion script has to be modified to fix the problem and the source data has to be reprocessed. Data that was imported before a fix would then have to be cleaned up and have the fix applied.
 
 ##Questions?
 - Please open a ticket on https://github.com/osmlab/nycbuildings/issues, and add a screenshot if possible.
