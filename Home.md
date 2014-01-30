@@ -11,11 +11,14 @@ Cleanup is necessary because the import started with unforeseen problems with ho
  - [enable Remote Control in preferences](http://josm.openstreetmap.de/wiki/Help/Preferences/RemoteControl) and make sure "Download objects to new layer" is checked, [screenshot](http://cl.ly/image/0n291j3c1p2x/Screen%20Shot%202013-10-08%20at%202.59.17%20PM.png)
 - Review that area and resolve any problems
 
-### Merging
+#### Merging
 The upload process is fairly straightforward, the most complex part is resolving conflicts between existing data and to-be-imported data: there are plenty of existing buildings in the New York City OSM map. Where they conflict with new data, a decision needs to be made. Here are a couple of simple rules to aid this decision:
-- Keep the best data -- A priori, there is not a preferred dataset. Compare building footprint quality and decide on a case by case basis, keeping the better dataset. In doubt, keep the OSM data.
-- Do not toss attribute data -- In case you decide to toss existing OSM data, do not toss existing attribute data, but copy it to new geometries.
-- Resolve preexisting conflicts -- In case you run into preexisting conflicts that might not have to do anything with building or address manipulation, resolve them before uploading.
+- Keep the best data
+ - A priori, there is not a preferred dataset. Compare building footprint quality and decide on a case by case basis, keeping the better dataset. In doubt, keep the OSM data.
+- Do not toss attribute data
+ - In case you decide to toss existing OSM data, do not toss existing attribute data, but copy it to new geometries.
+- Resolve preexisting conflicts
+ - In case you run into preexisting conflicts that might not have to do anything with building or address manipulation, resolve them before uploading.
 
 ## Future Corrections
 ####School buildings
