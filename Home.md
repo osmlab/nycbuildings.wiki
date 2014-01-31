@@ -54,7 +54,7 @@ Validating new buildings and addresses, you will find many "Crossing Buildings" 
 - [Write good changeset comments](http://wiki.openstreetmap.org/wiki/Good_changeset_comments)
 - Write english changeset comments
 - If you know something being imported is wrong but don't know how to proceed, don't upload it.
- - If it is a simple fix, fix it.
+- If you see something obviously wrong and it's a simple fix, fix it.
 - If there are nearby POIs that obviously belong to a building, move them onto the building and merge them if appropriate.
 - If you come across addresses that don't match the street they are on, [file an issue](https://github.com/osmlab/nycbuildings/issues) with a link to the area.
 - If you find an area where the roads are missing, check the TIGER street layer, if it's there add it.
