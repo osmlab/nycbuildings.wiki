@@ -36,8 +36,7 @@ The upload process is fairly straightforward, the most complex part is resolving
 - If possible outline the school boundary and tag that as `amenity=school`
 
 ####Double Addresses
-- A similar address with different street names in the same area
-- Action: keep both addresses
+- If there is the same address with only different street names in the same area keep both addresses
 - previous discussions:
  - https://github.com/osmlab/nycbuildings/issues/54
  - https://github.com/osmlab/nycbuildings/issues/37
@@ -51,15 +50,18 @@ Validating new buildings and addresses, you will find many "Crossing Buildings" 
 - Use good judgement in fixing misalignments. Note that likely, if buildings don't align with imagery, the buildings are correct. Especially the higher resolution imagery tends to suffer from misalignment.
 - When in doubt, don't upload but report the task in question on http://github.com/osmlab/nycbuildings/issues
 
-####General Advice/proceedure
+####General Procedure
 - [Write good changeset comments](http://wiki.openstreetmap.org/wiki/Good_changeset_comments)
 - Write english changeset comments
 - If you know something being imported is wrong but don't know how to proceed, don't upload it.
-- If it is obvious, move POIs into buildings where possible
+ - If it is a simple fix, fix it.
+- If there are nearby POIs that obviously belong to a building, move them onto the building and merge them if appropriate.
+- If you come across addresses that don't match the street they are on, [file an issue](https://github.com/osmlab/nycbuildings/issues) with a link to the area.
+- If you find an area where the roads are missing, check the TIGER street layer, if it's there add it.
+ - If the street is also not in TIGER, [file an issue](https://github.com/osmlab/nycbuildings/issues) with a link to the area.
 - If you have to split a building to conform to existing OSM data, it is acceptable to remove the DOITT tag.
 
 ## Cleanup Process
-#### Why Cleanup is necessary
 Cleanup is necessary because the import started with unforeseen problems with how the source data was applied to OSM. This usually means the conversion script has to be modified to fix the problem and the source data has to be reprocessed. Data that was imported before a fix would then have to be cleaned up and have the fix applied.
 
 ##Questions?
