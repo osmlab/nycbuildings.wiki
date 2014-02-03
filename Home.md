@@ -36,7 +36,7 @@ The upload process is fairly straightforward, the most complex part is resolving
 - If possible outline the school boundary and tag that as `amenity=school`
 
 ####Double Addresses
-- If a building has double addresses check, with only a different street name check the streets in the surrounding area. If one of the streets is nearby and from TIGER data, use the TIGER data name.
+- If a building has two addresses for a single building with only a different street name check the streets in the surrounding area. If one of the streets is nearby and from TIGER data, use the TIGER data name.
 - previous discussions:
  - https://github.com/osmlab/nycbuildings/issues/54
  - https://github.com/osmlab/nycbuildings/issues/37
