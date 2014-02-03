@@ -65,4 +65,4 @@ Validating new buildings and addresses, you will find many "Crossing Buildings" 
 Cleanup is necessary because the import started with unforeseen problems with how the source data was applied to OSM. This usually means the conversion script has to be modified to fix the problem and the source data has to be reprocessed. Data that was imported before a fix would then have to be cleaned up and have the fix applied.
 
 ##Questions?
-- Please open a ticket on https://github.com/osmlab/nycbuildings/issues, and add a screenshot if possible.
+- Please open a ticket on https://github.com/osmlab/nycbuildings/issues, and add a screenshot and a link to the area if possible.
