@@ -54,6 +54,7 @@ Validating new buildings and addresses, you will find many "Crossing Buildings" 
 - [Write good changeset comments](http://wiki.openstreetmap.org/wiki/Good_changeset_comments)
 - Write english changeset comments
 - If you know something being imported is wrong but don't know how to proceed, don't upload it.
+  - If it might be useful, add a note.
 - If you see something obviously wrong and it's a simple fix, fix it.
 - If you see a simple addition nearby to make the area better, add it.
 - If you find a building that is missing an address but everything else around has an address, if it is very obvious to guess what the address is, add that.
