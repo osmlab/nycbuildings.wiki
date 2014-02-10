@@ -48,6 +48,12 @@ The upload process is fairly straightforward, the most complex part is resolving
 
 Previous discussion https://github.com/osmlab/nycbuildings/issues/80
 
+## Crowded addresses
+
+Where you encounter crowded clusters of address nodes, space them out so that they are easier to manipulate for individuals in iD or JOSM. Place them in the vicinity of the corresponding road where it makes sense.
+
+Previous discussion https://github.com/osmlab/nycbuildings/issues/43
+
 ####Crossing Buildings
 Validating new buildings and addresses, you will find many "Crossing Buildings" errors. They are easy to fix:
 - Right click on validation error, select "Zoom to problem"
