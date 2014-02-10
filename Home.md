@@ -52,6 +52,9 @@ Validating new buildings and addresses, you will find many "Crossing Buildings" 
 - When in doubt, don't upload but report the task in question on http://github.com/osmlab/nycbuildings/issues
 
 ####General Procedure
+
+*If you encounter anything that is not clear how to fix with the data you're about to upload, please stop and file an issue on [http://github.com/osmlab/nycbuildings/issues](http://github.com/osmlab/nycbuildings/issues)*
+
 - [Write good changeset comments](http://wiki.openstreetmap.org/wiki/Good_changeset_comments)
 - Write english changeset comments
 - If you know something being imported is wrong but don't know how to proceed, don't upload it.
