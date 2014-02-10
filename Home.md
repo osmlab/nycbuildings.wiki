@@ -43,6 +43,11 @@ The upload process is fairly straightforward, the most complex part is resolving
  - https://github.com/osmlab/nycbuildings/issues/37
  - https://github.com/osmlab/nycbuildings/issues/75
 
+####Address not matching street name
+- If an address is not matching a street name, do not upload data, and file an issue on https://github.com/osmlab/nycbuildings/issues/
+
+Previous discussion https://github.com/osmlab/nycbuildings/issues/80
+
 ####Crossing Buildings
 Validating new buildings and addresses, you will find many "Crossing Buildings" errors. They are easy to fix:
 - Right click on validation error, select "Zoom to problem"
