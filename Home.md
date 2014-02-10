@@ -19,7 +19,8 @@ To validate a layer:
 - Enable the "Validation results" window (Window menu) and run validation by clicking "Validate" in the Validation results window.
 - Make sure nothing is selected when running validation or else only the selected elements will be validated.
 
-#### Merging
+#### Merge rules
+
 The upload process is fairly straightforward, the most complex part is resolving conflicts between existing data and to-be-imported data: there are plenty of existing buildings in the New York City OSM map. Where they conflict with new data, a decision needs to be made. Here are a couple of simple rules to aid this decision:
 - Keep the best data
  - A priori, there is not a preferred dataset. Compare building footprint quality and decide on a case by case basis, keeping the better dataset. In doubt, keep the OSM data.
