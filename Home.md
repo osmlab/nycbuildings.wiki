@@ -1,5 +1,19 @@
 *Documentation for importing NYC buildings and addresses to OpenStreetMap via the [OSM US Tasking Manager Job #2](http://tasks.openstreetmap.us/job/2)*
 
+## Participating
+
+To participate in the import, you [please apply by opening an issue on the issue queue](https://github.com/osmlab/nycbuildings/issues?state=open). We will get in touch and give you an introduction.
+
+Currently authorized accounts:
+
+- ingalls_nycbuildings
+- emacsen_nycbuildings
+- ebrelsford_nycbuildings
+- LizBarry_nycbuildings
+- Rub21_nycbuildings
+- ediyes_nycbuildings
+- lxbarth_nycbuildings
+
 ## Requirements
 
 - **Personal import account, separate from your regular account**. Create a new account for this import following the pattern `<username>_nycbuildings`
