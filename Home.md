@@ -16,6 +16,7 @@ Accounts currently registered for participation:
 
 ## Requirements
 
+- Registered for participation (see above)
 - **Personal import account, separate from your regular account**. Create a new account for this import following the pattern `<username>_nycbuildings`
 - [JOSM](http://josm.openstreetmap.de/)
 - [enable Remote Control in preferences](http://josm.openstreetmap.de/wiki/Help/Preferences/RemoteControl) **and** make sure "Download objects to new layer" is checked (screenshot)
