@@ -1,3 +1,15 @@
+Documentation for uploading NYC buildings and addresses to OpenStreetMap via the [OSM US Tasking Manager Job #2](http://tasks.openstreetmap.us/job/2)
+
+## Requirements
+
+- **Personal import account, separate from your regular account**. Create a new account for this import following the pattern `<username>_nycbuildings`
+- [JOSM](http://josm.openstreetmap.de/)
+- [enable Remote Control in preferences](http://josm.openstreetmap.de/wiki/Help/Preferences/RemoteControl) **and** make sure "Download objects to new layer" is checked (screenshot)
+
+*Screenshot: Enable and configure RemoteControl*
+
+![](http://cl.ly/image/0n291j3c1p2x/Screen%20Shot%202013-10-08%20at%202.59.17%20PM.png)
+
 ## Import Procedure
 - Create a dedicated user account for the import (different from your personal account)
  - `<username>_nycbuildings`
