@@ -1,5 +1,13 @@
 *Documentation for importing NYC buildings and addresses to OpenStreetMap via the [OSM US Tasking Manager Job #2](http://tasks.openstreetmap.us/job/2)*
 
+## Getting Started
+
+- Familiarize yourself with the documentation on this Wiki.
+- Set up your workspace as described below.
+- Apply for participation (see participating)
+- After applying for participation, we'll hop on a quick video call to give you an introduction.
+- After the introduction, you're good to go.
+
 ## Participating
 
 You are welcome to participate in the import, [please apply by opening an issue on the issue queue](https://github.com/osmlab/nycbuildings/issues/new). We will get in touch and give you an introduction.
