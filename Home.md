@@ -60,8 +60,8 @@ Each set of buildings needs to be reviewed and validated before it is uploaded.
 - Merge existing POI data into buildings, often this includes moving the POI. Only do so if certain.
 - Add a note where a local mapper could resolve a problem.
 
-Please read carefully up on [Common issues](https://github.com/osmlab/nycbuildings/wiki/Common-issues) to familiarize yourself with common data problems encountered in the import and existing NYC OSM data.
+Please read up carefully on [Common issues](https://github.com/osmlab/nycbuildings/wiki/Common-issues) to familiarize yourself with common data problems encountered in the import and existing NYC OSM data.
 
 ## Questions?
 
-If you identify any problems in the data you cannot solve or run into questions about the upload procedure, please open a ticket on https://github.com/osmlab/nycbuildings/issues, and add a screenshot and a link to the area if possible. 
+If you identify any problems in the data you cannot solve or run into questions about the upload procedure, consult the [Common issues](https://github.com/osmlab/nycbuildings/wiki/Common-issues) document or open a ticket on https://github.com/osmlab/nycbuildings/issues, and add a screenshot and a link to the area if possible. 
