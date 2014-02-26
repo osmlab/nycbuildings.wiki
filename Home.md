@@ -3,8 +3,8 @@
 ## Getting Started
 
 - Familiarize yourself with the documentation on this Wiki.
-- Set up your workspace as described below.
-- Apply for participation (see [Participating](https://github.com/osmlab/nycbuildings/wiki#wiki-participating) below)
+- Set up your workspace [as described below](https://github.com/osmlab/nycbuildings/wiki#wiki-setting-up-your-work-space).
+- Apply for participation [as described below](https://github.com/osmlab/nycbuildings/wiki#wiki-participating).
 - After applying for participation, we'll hop on a quick video call to give you an introduction.
 - After the introduction, you're good to go.
 
