@@ -2,7 +2,7 @@
 
 ## Participating
 
-To participate in the import, [please apply by opening an issue on the issue queue](https://github.com/osmlab/nycbuildings/issues/new). We will get in touch and give you an introduction.
+You are welcome to participate in the import, [please apply by opening an issue on the issue queue](https://github.com/osmlab/nycbuildings/issues/new). We will get in touch and give you an introduction.
 
 Accounts currently registered for participation:
 
