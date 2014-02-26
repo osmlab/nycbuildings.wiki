@@ -53,8 +53,8 @@ The upload process is fairly straightforward, the most complex part is resolving
  - A priori, there is not a preferred dataset. Compare building footprint quality and decide on a case by case basis, keeping the better dataset. In doubt, keep the OSM data.
 - Do not toss attribute data
  - In case you decide to toss existing OSM data, do not toss existing attribute data, but copy it to new geometries.
-- Resolve preexisting conflicts
- - In case you run into preexisting conflicts that might not have to do anything with building or address manipulation, resolve them before uploading.
+- Resolve pre-existing conflicts
+ - In case you run into pre-existing conflicts that might not have to do anything with building or address manipulation, resolve them before uploading.
 - Merge existing POI data into buildings
 
 ## Common issues
@@ -115,7 +115,7 @@ Validating new buildings and addresses, you will find many "Crossing Buildings" 
 *If you encounter anything that is not clear how to fix with the data you're about to upload, please stop and file an issue on [http://github.com/osmlab/nycbuildings/issues](http://github.com/osmlab/nycbuildings/issues)*
 
 - [Write good changeset comments](http://wiki.openstreetmap.org/wiki/Good_changeset_comments)
-- Write english changeset comments
+- Write English changeset comments
 - If you know something being imported is wrong but don't know how to proceed, don't upload it.
   - If it might be useful, add a note.
 - If you see something obviously wrong and it's a simple fix, fix it.
@@ -124,7 +124,7 @@ Validating new buildings and addresses, you will find many "Crossing Buildings" 
 - If there are nearby POIs that obviously belong to a building, move them onto the building and merge them if appropriate.
 - If you come across addresses that don't match the street they are on, [file an issue](https://github.com/osmlab/nycbuildings/issues) with a link to the area.
 - If you find an area where the roads are missing, check the TIGER street layer, if it's there add it.
- - If the street is also not in TIGER, [file an issue](https://github.com/osmlab/nycbuildings/issues) with a link to the area.
+  - If the street is also not in TIGER, [file an issue](https://github.com/osmlab/nycbuildings/issues) with a link to the area.
 - If you have to split a building, you should remove the DOITT tag.
 
 ##Questions?
