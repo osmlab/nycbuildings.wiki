@@ -14,7 +14,7 @@ Accounts currently registered for participation:
 - ediyes_nycbuildings
 - lxbarth_nycbuildings
 
-## Requirements
+## Setting up your work space
 
 - Registered for participation (see above)
 - **Personal import account, separate from your regular account**. Create a new account for this import following the pattern `<username>_nycbuildings`
