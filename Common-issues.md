@@ -54,3 +54,15 @@ Validating new buildings and addresses, you will find many "Crossing Buildings" 
 - Checking against imagery
 - Use good judgement in fixing misalignments. Note that likely, if buildings don't align with imagery, the buildings are correct. Especially the higher resolution imagery tends to suffer from misalignment.
 - When in doubt, don't upload but report the task in question on http://github.com/osmlab/nycbuildings/issues
+
+#### Missing TIGER roads
+
+If you find an area where the roads are missing, check the TIGER street layer, if it's there add it. If the street is also not in TIGER, [file an issue](https://github.com/osmlab/nycbuildings/issues) with a link to the area.
+
+#### Splitting buildings
+
+If you have to split a building, you should remove the DoITT bin tag.
+
+#### What if an address does not match the street name it is close by?
+
+If you come across addresses that don't match the street they are on, [file an issue](https://github.com/osmlab/nycbuildings/issues) with a link to the area.
