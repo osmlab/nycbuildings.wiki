@@ -81,6 +81,14 @@ Wherever you find duplicate nodes - in original uploads or in validation - simpl
 
 ![](http://cl.ly/image/0z310C1E1z1W/Screen%20Shot%202014-02-25%20at%2010.52.32%20PM.png)
 
+####Alignment with landuse and parks
+
+Where existing landuse or similar areas like parks do not align with buildings, make them align if you can make an educated assumption based on imagery and type of area.
+
+For instance, in this example the `landuse=commercial` zone intersects in an erratic way with building outlines, it should be aligned to follow building outlines.
+
+![](http://cl.ly/image/2y3W0Q3U280u/Screen%20Shot%202014-02-25%20at%2010.57.00%20PM.png)
+
 ## Crowded addresses
 
 Where you encounter crowded clusters of address nodes, space them out so that they are easier to manipulate for individuals in iD or JOSM. Place them in the vicinity of the corresponding road where it makes sense.
