@@ -52,6 +52,7 @@ Each set of buildings needs to be reviewed and validated before it is uploaded.
 
 *Manual review*
 
+- Check that addresses contain appropriate street names based on nearby streets
 - In case of preexisting building or address data:
  - Keep the best data: A priori, there is not a preferred dataset. Compare building footprint quality and decide on a case by case basis, keeping the better dataset. In doubt, keep the OSM data.
  - Do not toss attribute data: In case you decide to toss existing OSM data, do not toss existing attribute data, but copy it to new geometries.
