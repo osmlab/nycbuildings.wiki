@@ -25,6 +25,7 @@ Accounts currently registered for participation:
 ![](http://cl.ly/image/0n291j3c1p2x/Screen%20Shot%202013-10-08%20at%202.59.17%20PM.png)
 
 ## Import Procedure
+
 - Create a dedicated user account for the import (different from your personal account)
  - `<username>_nycbuildings`
 - In the [tasking manager](http://tasks.openstreetmap.us/job/2), click on the task tab and claim a task on the map by clicking on an area you'd like to work in
@@ -34,44 +35,29 @@ Accounts currently registered for participation:
 - Select the new buildings and addresses layer and validate the layer, fix all issues (more in Common Issues below)
 - Copy all geometry from new buildings and addresses layer and paste it into the existing OSM data layer.
 - Run validation on the existing OSM data layer that now contains new data, resolve all issues emanating from collisions between existing and new data (see merge rules).
-- Do a sanity check on data: do buildings register with imagery? Do addresses correspond to adjacent roads? (more on imagery below)
+- Review the data: do buildings register with imagery? Do addresses correspond to adjacent roads? (more on imagery below)
 - Merge POI information from nodes to corresponding building ways where there a POI clearly corresponds to a building. This is a clear case most often with schools and churches. When in doubt, leave the POI where it is.
-- Upload data to OSM
+- Upload data to OSM, use [a good changeset comments](http://wiki.openstreetmap.org/wiki/Good_changeset_comments) in English. **If you have any doubt about the quality of the data, do not upload, but report an issue [on the Github project](https://github.com/osmlab/nycbuildings/issues/)**
 - Go back to the Tasking Manager and mark the task as done (but not as validated)
 
-####Validating
-To validate a layer:
+#### Review and validation
+
+Each set of buildings needs to be reviewed and validated before it is uploaded.
+
+*JOSM validation*
+
 - Make sure the right layer is selected (green check mark in the layer box)
 - Enable the "Validation results" window (Window menu) and run validation by clicking "Validate" in the Validation results window.
 - Make sure nothing is selected when running validation or else only the selected elements will be validated.
 
-#### Merge rules
+*Manual review*
 
-The upload process is fairly straightforward, the most complex part is resolving conflicts between existing data and to-be-imported data: there are plenty of existing buildings in the New York City OSM map. Where they conflict with new data, a decision needs to be made. Here are a couple of simple rules to aid this decision:
-- Keep the best data
- - A priori, there is not a preferred dataset. Compare building footprint quality and decide on a case by case basis, keeping the better dataset. In doubt, keep the OSM data.
-- Do not toss attribute data
- - In case you decide to toss existing OSM data, do not toss existing attribute data, but copy it to new geometries.
-- Resolve pre-existing conflicts
- - In case you run into pre-existing conflicts that might not have to do anything with building or address manipulation, resolve them before uploading.
-- Merge existing POI data into buildings
+- In case of preexisting building or address data:
+ - Keep the best data: A priori, there is not a preferred dataset. Compare building footprint quality and decide on a case by case basis, keeping the better dataset. In doubt, keep the OSM data.
+ - Do not toss attribute data: In case you decide to toss existing OSM data, do not toss existing attribute data, but copy it to new geometries.
+- If you see a preexisting error and it's a simple fix, fix it.
+- Merge existing POI data into buildings, often this includes moving the POI. Only do so if certain.
+- Add a note where a local mapper could resolve a problem.
 
-##General Procedure
-
-*If you encounter anything that is not clear how to fix with the data you're about to upload, please stop and file an issue on [http://github.com/osmlab/nycbuildings/issues](http://github.com/osmlab/nycbuildings/issues)*
-
-- [Write good changeset comments](http://wiki.openstreetmap.org/wiki/Good_changeset_comments)
-- Write English changeset comments
-- If you know something being imported is wrong but don't know how to proceed, don't upload it.
-  - If it might be useful, add a note.
-- If you see something obviously wrong and it's a simple fix, fix it.
-- If you see a simple addition nearby to make the area better, add it.
-- If you find a building that is missing an address but everything else around has an address, if it is very obvious to guess what the address is, add that.
-- If there are nearby POIs that obviously belong to a building, move them onto the building and merge them if appropriate.
-- If you come across addresses that don't match the street they are on, [file an issue](https://github.com/osmlab/nycbuildings/issues) with a link to the area.
-- If you find an area where the roads are missing, check the TIGER street layer, if it's there add it.
-  - If the street is also not in TIGER, [file an issue](https://github.com/osmlab/nycbuildings/issues) with a link to the area.
-- If you have to split a building, you should remove the DOITT tag.
-
-##Questions?
-- Please open a ticket on https://github.com/osmlab/nycbuildings/issues, and add a screenshot and a link to the area if possible.
+## Questions?
+If you identify any problems in the data you cannot solve or run into questions about the upload procedure, please open a ticket on https://github.com/osmlab/nycbuildings/issues, and add a screenshot and a link to the area if possible.
