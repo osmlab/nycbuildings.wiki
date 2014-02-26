@@ -63,7 +63,7 @@ The upload process is fairly straightforward, the most complex part is resolving
 
 Where possible, merge those POIs into building outlines or place them into the corresponding building outline if a merge is not appropriate.
 
-*Note:* There are many POIs from a previous GNIS import in the NYC map. In many cases the GNIS imported location is off by multiple houses or even blocks from the actual location. If uncertain, do not modify the GNIS imported POI.
+*Note:* There are many POIs from a previous GNIS import in the NYC map. In many cases the GNIS imported location is off by multiple houses or even blocks from the actual location. If uncertain, do not modify the GNIS imported POI. You can recognize GNIS imported POIs by their tags with `gnis:` prefixes.
 
 ####School buildings
 - Buildings that are school buildings should be tagged as `building=school`
