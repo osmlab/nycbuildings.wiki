@@ -58,10 +58,17 @@ The upload process is fairly straightforward, the most complex part is resolving
 - Merge existing POI data into buildings
 
 ## Common issues
+
+#### Existing POIs
+
+There are many POIs from a previous GNIS import in the NYC map. Where possible, merge those POIs into building outlines or place them into the corresponding building outline if a merge is not appropriate.
+
+*Note:* in many cases the GNIS imported location is off by multiple houses or even blocks from the actual location. If uncertain, do not modify the GNIS imported POI.
+
 ####School buildings
-- Buildings inside of schools should be tagged as `building=school`
-- They should not be tagged `amenity=school`
-- If possible outline the school boundary and tag that as `amenity=school`
+- Buildings that are school buildings should be tagged as `building=school`
+- Buildings must never be tagged `amenity=school`
+- If possible, outline the school boundary and tag that as `amenity=school`
 
 ####Double Addresses
 - If a building has two addresses for a single building with only a different street name check the streets in the surrounding area. If one of the streets is nearby and from TIGER data, use the TIGER data name.
