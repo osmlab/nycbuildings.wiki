@@ -75,6 +75,12 @@ The upload process is fairly straightforward, the most complex part is resolving
 
 Previous discussion https://github.com/osmlab/nycbuildings/issues/80
 
+####Duplicate nodes
+
+Wherever you find duplicate nodes - in original uploads or in validation - simply merge them.
+
+![](http://cl.ly/image/0z310C1E1z1W/Screen%20Shot%202014-02-25%20at%2010.52.32%20PM.png)
+
 ## Crowded addresses
 
 Where you encounter crowded clusters of address nodes, space them out so that they are easier to manipulate for individuals in iD or JOSM. Place them in the vicinity of the corresponding road where it makes sense.
