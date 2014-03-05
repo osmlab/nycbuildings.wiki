@@ -59,9 +59,17 @@ Validating new buildings and addresses, you will find many "Crossing Buildings" 
 
 If you find an area where the roads are missing, check the TIGER street layer, if it's there add it. If the street is also not in TIGER, [file an issue](https://github.com/osmlab/nycbuildings/issues) with a link to the area.
 
+#### Skyways
+
+Separate skyways into their own shapes and tag them as `building=yes` and `layer=1`.
+
+![](http://cl.ly/image/3j2c080W1t1L/Screen%20Shot%202014-03-05%20at%2012.28.18%20PM.png)
+
+![](http://cl.ly/image/1U33311X0U0o/Screen%20Shot%202014-03-05%20at%2012.29.23%20PM.png)
+
 #### Splitting buildings
 
-If you have to split a building, you should remove the DoITT bin tag.
+If you split a building, keep the NYC BIN (doitt:bin) on both polygons.
 
 #### What if an address does not match the street name it is close by?
 
