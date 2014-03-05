@@ -21,6 +21,7 @@ Accounts currently registered for uploads:
 - Rub21_nycbuildings
 - ediyes_nycbuildings
 - lxbarth_nycbuildings
+- aaron_nycbuildings
 
 ## Setting up your work space
 
