@@ -7,9 +7,9 @@ The addresses which had the special_code `A` or `B` were mostly outdated, but we
 The wrong addresses have been grouped into clusters of not more than 20 items. Pick an area to work on from the [cleanup ticket](https://github.com/osmlab/nycbuildings/issues/141) to load the address objects requiring cleanup into JOSM
 
 **Step 2: Add imagery**
-Add these two custom imagery layers into JOSM for easy identification of the objects requiring cleanup.
-- NYC A Addresses `tms:https://{switch:a,b,c}.tiles.mapbox.com/v4/ruben.b62d31b1/{z}/{x}/{y}.png?access_token=pk.eyJ1IjoicnViZW4iLCJhIjoiYlBrdkpRWSJ9.JgDDxJkvDn3us36aGzR6vg`
-- NYC B Addresses `tms:https://{switch:a,b,c}.tiles.mapbox.com/v4/ruben.61efb1aa/{z}/{x}/{y}.png?access_token=pk.eyJ1IjoicnViZW4iLCJhIjoiYlBrdkpRWSJ9.JgDDxJkvDn3us36aGzR6vg`
+Add these two custom tms imagery layers into JOSM for easy identification of the objects requiring cleanup.
+- NYC A Addresses `https://{switch:a,b,c}.tiles.mapbox.com/v4/ruben.b62d31b1/{z}/{x}/{y}.png?access_token=pk.eyJ1IjoicnViZW4iLCJhIjoiYlBrdkpRWSJ9.JgDDxJkvDn3us36aGzR6vg`
+- NYC B Addresses `https://{switch:a,b,c}.tiles.mapbox.com/v4/ruben.61efb1aa/{z}/{x}/{y}.png?access_token=pk.eyJ1IjoicnViZW4iLCJhIjoiYlBrdkpRWSJ9.JgDDxJkvDn3us36aGzR6vg`
 
 **Step 3: Check object history**
 Before making any corrections, check the object history to confirm no other users have made any corrections/update to the address object. If there have been changes since the import, do not make any further changes and move to the next object.
