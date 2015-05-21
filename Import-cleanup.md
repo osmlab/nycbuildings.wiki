@@ -1,0 +1,1 @@
+The NYC address import into OSM consisted of a set of outdated addresses. This is documented [here](https://github.com/osmlab/nycbuildings/issues/116). 
