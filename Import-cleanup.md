@@ -1,6 +1,8 @@
 The NYC address import into OSM consisted of a set of [outdated addresses](https://github.com/osmlab/nycbuildings/issues/116) which requires manual cleanup.
 
-we worked in a script , it makes urls to find special c= A and special_co= B address and download in JOSM, it work using csv files extracted from [NYC Building Footprints](https://data.cityofnewyork.us/Housing-Development/Building-Footprints/tb92-6tj8):[a.csv](https://github.com/osmlab/nycbuildings/blob/master/fixes/clean-up-special_co-address/a.csv), [b.csv](https://github.com/osmlab/nycbuildings/blob/master/fixes/clean-up-special_co-address/b.csv)
+we worked in a script , it makes urls to find special c= A and special_co= B address and download in JOSM, it work using csv files extracted from [NYC Building Footprints](https://data.cityofnewyork.us/Housing-Development/Building-Footprints/tb92-6tj8):
+- [a.csv](https://github.com/osmlab/nycbuildings/blob/master/fixes/clean-up-special_co-address/a.csv)
+- [b.csv](https://github.com/osmlab/nycbuildings/blob/master/fixes/clean-up-special_co-address/b.csv)
 
 more about the script [here](https://github.com/osmlab/nycbuildings/tree/master/fixes/clean-up-special_co-address):
 
