@@ -12,8 +12,9 @@ Every special A/B address needs to be examined and the `addr:housenumber`, `addr
 
 Add these two custom tms imagery layers into JOSM for easy identification of the objects requiring cleanup.
 
-- NYC A Addresses `https://{switch:a,b,c}.tiles.mapbox.com/v4/ruben.b62d31b1/{z}/{x}/{y}.png?access_token=pk.eyJ1IjoicnViZW4iLCJhIjoiYlBrdkpRWSJ9.JgDDxJkvDn3us36aGzR6vg`
-- NYC B Addresses `https://{switch:a,b,c}.tiles.mapbox.com/v4/ruben.61efb1aa/{z}/{x}/{y}.png?access_token=pk.eyJ1IjoicnViZW4iLCJhIjoiYlBrdkpRWSJ9.JgDDxJkvDn3us36aGzR6vg`
+- NYC A Addresses `https://{switch:a,b,c}.tiles.mapbox.com/v4/ruben.ma4ko888/{z}/{x}/{y}.png?access_token=pk.eyJ1IjoicnViZW4iLCJhIjoiYlBrdkpRWSJ9.JgDDxJkvDn3us36aGzR6vg`
+
+- NYC B Addresses `https://{switch:a,b,c}.tiles.mapbox.com/v4/ruben.ma4lak4o/{z}/{x}/{y}.png?access_token=pk.eyJ1IjoicnViZW4iLCJhIjoiYlBrdkpRWSJ9.JgDDxJkvDn3us36aGzR6vg`
 
 **Step 1: Pick an area**
 The wrong addresses have been grouped into clusters of not more than 20 items. Pick an area to work on from the [cleanup ticket](https://github.com/osmlab/nycbuildings/issues/141) to load the address objects requiring cleanup into JOSM, turn on the NYC A and the NYC B imagery layers you configured in the preparatory step.
